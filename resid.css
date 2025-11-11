@@ -1,0 +1,459 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 60px;
+  padding-right: 60px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.nav-link {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.nav-link a:hover {
+  color: #ff6b6b; 
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+}
+
+.nav-logo a {
+  color: black;
+  text-decoration: none;
+  font-size: 18px;
+  margin-left: 20px;
+  transition: color 0.3s;
+}
+
+.twitter:hover{
+    color: #1DA1F2;
+
+}
+.facebook:hover{
+    color: #1877F2;
+
+}
+
+
+.insta:hover{
+    color: #833AB4;
+
+}
+.logotwo{
+    padding-left: 50px;
+    font-size: 35px;
+}
+
+.categori {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+
+}
+.categori a{
+    margin: 0;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 500;
+    margin-left: auto;
+    padding: 14px 24px;
+    background: #FFF8E6;
+    color: #000;
+    border: none;
+    border-radius: 9990px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+
+.section-bar{
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+}
+.breakfast{
+      width: 120px;
+      background: #f4f1df;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.25s;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    
+}
+
+.breakfast img {
+      width: 120px;
+      height: 120px;
+      padding-bottom: 10px;
+      border-radius: 20px;
+      background: #f4f1df;
+      object-fit: contain;
+      display: block;
+      margin: 0;
+    }
+
+.breakfast:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+
+
+.breakfast p {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 500;
+      color: #333;
+      padding-bottom: 10px;
+      text-align: center;
+    }
+.vegan{
+      width: 120px;
+      background: #f4f1df;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.25s;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 20px;
+}
+
+
+.vegan img {
+      width: 120px;
+      height: 120px;
+      padding-bottom: 0px;
+      border-radius: 20px;
+      background: #f4f1df;
+      object-fit: contain;
+      display: block;
+      margin: 0;
+      
+    }
+.vegan:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+
+
+.vegan p {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 500;
+      color: #333;
+      padding-bottom: 10px;
+      text-align: center;
+    }
+.meat{
+      width: 120px;
+      background: #f4f1df;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.25s;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 20px;
+}
+.meat img {
+      width: 120px;
+      height: 120px;
+      padding-bottom: 0px;
+      border-radius: 20px;
+      background: #f4f1df;
+      object-fit: contain;
+      display: block;
+      margin: 0;
+      
+    }
+.meat:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+.meat p {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 500;
+      color: #333;
+      padding-bottom: 10px;
+      text-align: center;
+    }
+.dessert{
+      width: 120px;
+      background: #f4f1df;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.25s;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 20px;
+}
+
+.dessert img {
+      width: 120px;
+      height: 120px;
+      padding-bottom: 0px;
+      border-radius: 20px;
+      background: #f4f1df;
+      object-fit: contain;
+      display: block;
+      margin: 0;
+      
+    }
+.dessert:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.dessert p {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 500;
+      color: #333;
+      padding-bottom: 10px;
+      text-align: center;
+      
+    }
+.lunch{
+      width: 120px;
+      background: #f4f1df;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.25s;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 10px;
+}
+.lunch img {
+      width: 120px;
+      height: 120px;
+      padding-bottom: 0px;
+      border-radius: 20px;
+      background: #f4f1df;
+      object-fit: contain;
+      display: block;
+      margin: 0;
+      
+    }
+.lunch:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.lunch p {
+      margin: 0px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #333;
+      padding-bottom: 20px;
+      text-align: center;
+    }
+.menu{
+    text-align: center;
+    color: #676464;
+    padding-left: 300px;
+    padding-right: 300px;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+    
+}
+
+.menu-foods{
+    width: 350px;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.menu-foods:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+}
+
+.menu-foods img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.menu-foods h3{
+    font-size: 20px;
+    padding: 15px;
+    margin: 0;
+    color: #222;
+    font-weight: 600;
+}
+
+.menu-foods .details{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    font-size: 14px;
+    color: #555;
+}
+
+.email-signup {
+  position: relative; 
+  background: #e7f7ff;
+  padding: 60px;
+  text-align: center;
+  border-radius: 25px;
+  margin: 80px auto;
+  max-width: 1100px;
+  overflow: hidden; 
+}
+
+
+.email-signup::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 250px;
+  height: 250px;
+  background: url("sekiller/afef07d88f7de7b3c817ff8088ad78285106b28f.png") no-repeat center/contain;
+  pointer-events: none;
+}
+
+
+.email-signup::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 260px;
+  height: 260px;
+  background: url("sekiller/3c607ae1aa6507db237db4c1275d01f53b014a9d.png") no-repeat center/contain;
+  pointer-events: none;
+}
+
+.email-signup h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.email-signup p {
+  max-width: 600px;
+  margin: 0 auto 25px auto;
+  color: #666;
+}
+
+.email-signup-input {
+  background: white;
+  width: 450px;
+  margin: auto;
+  padding: 6px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+}
+
+.email-signup-input input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 12px;
+  border-radius: 50px;
+  font-size: 14px;
+}
+
+.email-signup-input button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+
+.end {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  flex-wrap: wrap;
+}
+
+.footer-primary p{
+  color: #444;
+  margin-top: 10px;
+}
+
+.footer-items {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+.footer-items a {
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+}
+
+.footer-items a:hover {
+  color: #ff6b6b;
+}
+
+.footer-social a {
+  margin-left: 20px;
+  font-size: 18px;
+  color: black;
+}
+
+.by {
+  text-align: center;
+  color: #666;
+  padding-bottom: 40px;
+}
